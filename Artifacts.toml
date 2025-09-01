@@ -1,325 +1,325 @@
 [[finufft]]
 arch = "aarch64"
-git-tree-sha1 = "b3e91ffb04181ec1ca82ae27408e51dead40ab4f"
+git-tree-sha1 = "455f4211341401c574e2c0b0ad213f9de9996172"
 lazy = true
 os = "macos"
 
     [[finufft.download]]
-    sha256 = "e9bd1a294354ed3b51211f08ddae43cdff420748439de02bd40deda5c5afa67d"
-    url = "https://github.com/JuliaBinaryWrappers/finufft_jll.jl/releases/download/finufft-v2.4.0+1/finufft.v2.4.0.aarch64-apple-darwin.tar.gz"
+    sha256 = "b0cb0c3d5beab45ba5053fc140bdab5f525d9e65ca7ac6b39312330938aa1a0b"
+    url = "https://github.com/JuliaBinaryWrappers/finufft_jll.jl/releases/download/finufft-v2.4.1+0/finufft.v2.4.1.aarch64-apple-darwin.tar.gz"
 [[finufft]]
 arch = "aarch64"
-git-tree-sha1 = "86ccc3c7f2dd7502dfb361f63771294fc83d19c8"
+git-tree-sha1 = "3949ce51fa0a611a5fe28db57269f584fe7f026d"
 lazy = true
 libc = "glibc"
 os = "linux"
 
     [[finufft.download]]
-    sha256 = "fe295ac9b3de6d1270f177ee233cfd80e1368c8760fc9d018e3b84ac4a95d2e3"
-    url = "https://github.com/JuliaBinaryWrappers/finufft_jll.jl/releases/download/finufft-v2.4.0+1/finufft.v2.4.0.aarch64-linux-gnu.tar.gz"
+    sha256 = "5c25896cf8fdccb3683380fc537a0e7c677114cec7bfc7fb8838e3f5bc4632ec"
+    url = "https://github.com/JuliaBinaryWrappers/finufft_jll.jl/releases/download/finufft-v2.4.1+0/finufft.v2.4.1.aarch64-linux-gnu.tar.gz"
 [[finufft]]
 arch = "aarch64"
-git-tree-sha1 = "f5f338c74a8c542a281d21780d2d292ebed8a54a"
+git-tree-sha1 = "440470a6d20b156b44973075ce414acb482eafec"
 lazy = true
 libc = "musl"
 os = "linux"
 
     [[finufft.download]]
-    sha256 = "b363f1a347d38cf4172610e84852787ad6f1a6228d32a6e6a18fcb7646c2fae7"
-    url = "https://github.com/JuliaBinaryWrappers/finufft_jll.jl/releases/download/finufft-v2.4.0+1/finufft.v2.4.0.aarch64-linux-musl.tar.gz"
+    sha256 = "b9913715ddfe1aad91569538769d6d164646c2a5fa72ccced83ada0386dbd137"
+    url = "https://github.com/JuliaBinaryWrappers/finufft_jll.jl/releases/download/finufft-v2.4.1+0/finufft.v2.4.1.aarch64-linux-musl.tar.gz"
 [[finufft]]
 arch = "i686"
-git-tree-sha1 = "c72d9b596e49bf7b60748bee83d71b09d099296b"
+git-tree-sha1 = "fed2baffac52b80c9b36238919ff2745f01811e3"
 lazy = true
 libc = "glibc"
 os = "linux"
 
     [[finufft.download]]
-    sha256 = "f0ce7b43edba3d558939879cf0193cf78ff0b8dccc806f8b95e546fcd39de386"
-    url = "https://github.com/JuliaBinaryWrappers/finufft_jll.jl/releases/download/finufft-v2.4.0+1/finufft.v2.4.0.i686-linux-gnu.tar.gz"
+    sha256 = "9dcdd41072cfa1205d67b846f50c5714c857bddd8026efa9d32d0605fd43cd16"
+    url = "https://github.com/JuliaBinaryWrappers/finufft_jll.jl/releases/download/finufft-v2.4.1+0/finufft.v2.4.1.i686-linux-gnu.tar.gz"
 [[finufft]]
 arch = "i686"
-git-tree-sha1 = "bb0afc18e5eddd77f39c70dbc986f097d572734e"
+git-tree-sha1 = "2cf5325dadf2e6562cc64bc9dcc43d11d8b69f55"
 lazy = true
 libc = "musl"
 os = "linux"
 
     [[finufft.download]]
-    sha256 = "9e97b0f07e7290836bae44eec4da1ed3c7433d256c3e138f68ab5cbff9c17220"
-    url = "https://github.com/JuliaBinaryWrappers/finufft_jll.jl/releases/download/finufft-v2.4.0+1/finufft.v2.4.0.i686-linux-musl.tar.gz"
+    sha256 = "1676b04c796129c877fb5563771235beffbc5c8ff1ff511c97fd6c09359b2edd"
+    url = "https://github.com/JuliaBinaryWrappers/finufft_jll.jl/releases/download/finufft-v2.4.1+0/finufft.v2.4.1.i686-linux-musl.tar.gz"
 [[finufft]]
 arch = "i686"
 cxxstring_abi = "cxx03"
-git-tree-sha1 = "16e760641a96ec3c9532dc546c75204f08dee079"
+git-tree-sha1 = "a4d75c5323b6c81a3ed68cf10e5576afdc3d429f"
 lazy = true
 os = "windows"
 
     [[finufft.download]]
-    sha256 = "f46d2fd60c05b28c5582bf64f993ea838ebb630c9e7b7359ad63a01e139bbd54"
-    url = "https://github.com/JuliaBinaryWrappers/finufft_jll.jl/releases/download/finufft-v2.4.0+1/finufft.v2.4.0.i686-w64-mingw32-cxx03.tar.gz"
+    sha256 = "d9e81f590aa0e20cd6be3f9e5965d032486cca1447051d6cf0e53c485a57fa1c"
+    url = "https://github.com/JuliaBinaryWrappers/finufft_jll.jl/releases/download/finufft-v2.4.1+0/finufft.v2.4.1.i686-w64-mingw32-cxx03.tar.gz"
 [[finufft]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "44c3e1da29fcbe0241a43c6a57c5fe3eb121b4b5"
+git-tree-sha1 = "e65461cf986e065297bf52290af89bb870675987"
 lazy = true
 os = "windows"
 
     [[finufft.download]]
-    sha256 = "93c548663a286e58ff6deaebab80e3ccd738794250822b76aaa13e2a48dbfabe"
-    url = "https://github.com/JuliaBinaryWrappers/finufft_jll.jl/releases/download/finufft-v2.4.0+1/finufft.v2.4.0.i686-w64-mingw32-cxx11.tar.gz"
+    sha256 = "41d8e39e7e52bf229095af3d92af0ff2c345bc40c9a5b45cb7890409765a2ed7"
+    url = "https://github.com/JuliaBinaryWrappers/finufft_jll.jl/releases/download/finufft-v2.4.1+0/finufft.v2.4.1.i686-w64-mingw32-cxx11.tar.gz"
 [[finufft]]
 arch = "x86_64"
-git-tree-sha1 = "e846f0fb07b88dbd7c12efc7955e434dc751a07a"
+git-tree-sha1 = "ce28c81fbdcfebea28cd597a0314af4475608646"
 lazy = true
 march = "avx"
 os = "macos"
 
     [[finufft.download]]
-    sha256 = "054595ce1ba7787ce91f89a69144b96b7289cb551b4a36d22f213ab3c4f6cc09"
-    url = "https://github.com/JuliaBinaryWrappers/finufft_jll.jl/releases/download/finufft-v2.4.0+1/finufft.v2.4.0.x86_64-apple-darwin-march+avx.tar.gz"
+    sha256 = "2402b9703d5e94ab1ee2d135ecf3ed2fbb197b2c3d2dd423110abb68e251189f"
+    url = "https://github.com/JuliaBinaryWrappers/finufft_jll.jl/releases/download/finufft-v2.4.1+0/finufft.v2.4.1.x86_64-apple-darwin-march+avx.tar.gz"
 [[finufft]]
 arch = "x86_64"
-git-tree-sha1 = "c171c28f5547890e7b8a55e0dbd7d7b3cec3f964"
+git-tree-sha1 = "4da21dffcaab9e41c4dfba928094ca25cac75c9a"
 lazy = true
 march = "avx2"
 os = "macos"
 
     [[finufft.download]]
-    sha256 = "869ad2fdb13ecaa4d671126d1f2799ee9ca4bb1fa982ab5d2ed8c9aff532a6b8"
-    url = "https://github.com/JuliaBinaryWrappers/finufft_jll.jl/releases/download/finufft-v2.4.0+1/finufft.v2.4.0.x86_64-apple-darwin-march+avx2.tar.gz"
+    sha256 = "8ebeecea244a5858cbf67622675ce213ff1f4824ca7aa2d3a474c1d6ae3ea34e"
+    url = "https://github.com/JuliaBinaryWrappers/finufft_jll.jl/releases/download/finufft-v2.4.1+0/finufft.v2.4.1.x86_64-apple-darwin-march+avx2.tar.gz"
 [[finufft]]
 arch = "x86_64"
-git-tree-sha1 = "80fcf8d125b03da71a3c7bfeac8548ad3587b85a"
+git-tree-sha1 = "b4766c008526e04143040609a23e6762c957e256"
 lazy = true
 march = "avx512"
 os = "macos"
 
     [[finufft.download]]
-    sha256 = "bc97684d0c5274dad645c6b2623accac294a7675ac0de0f91115ad952c5825a0"
-    url = "https://github.com/JuliaBinaryWrappers/finufft_jll.jl/releases/download/finufft-v2.4.0+1/finufft.v2.4.0.x86_64-apple-darwin-march+avx512.tar.gz"
+    sha256 = "9c1a601b53188d2ee037616cd5f04502b8b857dc9e2f239c9b926f889a3d12e7"
+    url = "https://github.com/JuliaBinaryWrappers/finufft_jll.jl/releases/download/finufft-v2.4.1+0/finufft.v2.4.1.x86_64-apple-darwin-march+avx512.tar.gz"
 [[finufft]]
 arch = "x86_64"
-git-tree-sha1 = "ba5e49bbce5c747d5a3f982f2eb5babd2b4298ef"
+git-tree-sha1 = "47722590d9e3ca985e5486168bac31e644e02a86"
 lazy = true
 march = "x86_64"
 os = "macos"
 
     [[finufft.download]]
-    sha256 = "18d32ae7b1548ebdc6896f1d5e426b533fe38a6135ce62a6cae2d3326142502c"
-    url = "https://github.com/JuliaBinaryWrappers/finufft_jll.jl/releases/download/finufft-v2.4.0+1/finufft.v2.4.0.x86_64-apple-darwin-march+x86_64.tar.gz"
+    sha256 = "8c9b6922263e2d46e0193aa50979631c40325a3adf291d899a4fc5c78712dda0"
+    url = "https://github.com/JuliaBinaryWrappers/finufft_jll.jl/releases/download/finufft-v2.4.1+0/finufft.v2.4.1.x86_64-apple-darwin-march+x86_64.tar.gz"
 [[finufft]]
 arch = "x86_64"
-git-tree-sha1 = "82fd3de404288227f312a300591aca046229ca9a"
+git-tree-sha1 = "28e529d213ba45dbc4cd2670aa3f639326f0b1e2"
 lazy = true
 libc = "glibc"
 march = "avx"
 os = "linux"
 
     [[finufft.download]]
-    sha256 = "b13797b42a4a91eb178d3eba6672daa38f8952870b6dae966604e4fdf12e4555"
-    url = "https://github.com/JuliaBinaryWrappers/finufft_jll.jl/releases/download/finufft-v2.4.0+1/finufft.v2.4.0.x86_64-linux-gnu-march+avx.tar.gz"
+    sha256 = "e5b4dc75d88d4430156c4c74d728b8b68fc00280760e940ce15d7175df886d2a"
+    url = "https://github.com/JuliaBinaryWrappers/finufft_jll.jl/releases/download/finufft-v2.4.1+0/finufft.v2.4.1.x86_64-linux-gnu-march+avx.tar.gz"
 [[finufft]]
 arch = "x86_64"
-git-tree-sha1 = "94de9fddd7ee11b4f210dcb51850ba532ed3097d"
+git-tree-sha1 = "874dbf2ba1a3d67fa0ffe092249f855072f78d08"
 lazy = true
 libc = "glibc"
 march = "avx2"
 os = "linux"
 
     [[finufft.download]]
-    sha256 = "92f340c8b7683c636f9bb3ee6835acb6d450fafc43abdee8d76bddf62b5e084c"
-    url = "https://github.com/JuliaBinaryWrappers/finufft_jll.jl/releases/download/finufft-v2.4.0+1/finufft.v2.4.0.x86_64-linux-gnu-march+avx2.tar.gz"
+    sha256 = "2565a4886247a62a2997c2062b2ae7fa59b40d75bdb292b741e055787ea13b44"
+    url = "https://github.com/JuliaBinaryWrappers/finufft_jll.jl/releases/download/finufft-v2.4.1+0/finufft.v2.4.1.x86_64-linux-gnu-march+avx2.tar.gz"
 [[finufft]]
 arch = "x86_64"
-git-tree-sha1 = "38ed11ad4b2163d02e3ddddc8369e9ab426f1bb7"
+git-tree-sha1 = "436f26fdd503ce830e4fb0d26b8a372c8a0c272b"
 lazy = true
 libc = "glibc"
 march = "avx512"
 os = "linux"
 
     [[finufft.download]]
-    sha256 = "cfea012301a6a7b38b3fb4fb2be723c717af5e44b8afb4097cf257d67e3efee0"
-    url = "https://github.com/JuliaBinaryWrappers/finufft_jll.jl/releases/download/finufft-v2.4.0+1/finufft.v2.4.0.x86_64-linux-gnu-march+avx512.tar.gz"
+    sha256 = "d3f322455ffd43533df9e0f32bc626d85384c159f0081ba6dfd791f5583c941c"
+    url = "https://github.com/JuliaBinaryWrappers/finufft_jll.jl/releases/download/finufft-v2.4.1+0/finufft.v2.4.1.x86_64-linux-gnu-march+avx512.tar.gz"
 [[finufft]]
 arch = "x86_64"
-git-tree-sha1 = "42923b82011c5ef18a6f01ecc4198f94fdbc16bc"
+git-tree-sha1 = "1d48c4d09786baf3f569294a9d5e1cca27c84e92"
 lazy = true
 libc = "glibc"
 march = "x86_64"
 os = "linux"
 
     [[finufft.download]]
-    sha256 = "47f15fa20c9195ce543ec43f883f07e8a62d320f3e64fb71f2536faee42313bf"
-    url = "https://github.com/JuliaBinaryWrappers/finufft_jll.jl/releases/download/finufft-v2.4.0+1/finufft.v2.4.0.x86_64-linux-gnu-march+x86_64.tar.gz"
+    sha256 = "cfa4e5c02f78304344c75bebfa74deaf103cdbe599f12c632fb90dec81062e6f"
+    url = "https://github.com/JuliaBinaryWrappers/finufft_jll.jl/releases/download/finufft-v2.4.1+0/finufft.v2.4.1.x86_64-linux-gnu-march+x86_64.tar.gz"
 [[finufft]]
 arch = "x86_64"
-git-tree-sha1 = "a3a620a80d851dba9627c3465be09c5eaa6ef951"
+git-tree-sha1 = "caaa3deab480adc849824edaaf991cceafc5262b"
 lazy = true
 libc = "musl"
 march = "avx"
 os = "linux"
 
     [[finufft.download]]
-    sha256 = "7b794cd196c998fe1d4fbbc23b6193be3f24a2352b57205c95bf127a8372c8bc"
-    url = "https://github.com/JuliaBinaryWrappers/finufft_jll.jl/releases/download/finufft-v2.4.0+1/finufft.v2.4.0.x86_64-linux-musl-march+avx.tar.gz"
+    sha256 = "3183c81c642373e34fa17bbf7fbdf7344af2be4e057c6632ae78dc865cbb4f26"
+    url = "https://github.com/JuliaBinaryWrappers/finufft_jll.jl/releases/download/finufft-v2.4.1+0/finufft.v2.4.1.x86_64-linux-musl-march+avx.tar.gz"
 [[finufft]]
 arch = "x86_64"
-git-tree-sha1 = "9395e3ba7b4b2acf56153a688a6ab7977a22d63c"
+git-tree-sha1 = "4165f2c00a66b138d92f59c64abacf386405b312"
 lazy = true
 libc = "musl"
 march = "avx2"
 os = "linux"
 
     [[finufft.download]]
-    sha256 = "9cbcebc5dafc418cf27044b41eff74a524accd2a1f39eedb99ba77d723a818de"
-    url = "https://github.com/JuliaBinaryWrappers/finufft_jll.jl/releases/download/finufft-v2.4.0+1/finufft.v2.4.0.x86_64-linux-musl-march+avx2.tar.gz"
+    sha256 = "1e87deb486b62e2c3507672ee25d0dd89d334cfaef552d5297bdabbdc56b24d5"
+    url = "https://github.com/JuliaBinaryWrappers/finufft_jll.jl/releases/download/finufft-v2.4.1+0/finufft.v2.4.1.x86_64-linux-musl-march+avx2.tar.gz"
 [[finufft]]
 arch = "x86_64"
-git-tree-sha1 = "b80d9adec51ec7472c4d12d34cc2bd69e2d20a37"
+git-tree-sha1 = "4f95abd908d1d92c486e7923cee2cf45224d4fcf"
 lazy = true
 libc = "musl"
 march = "avx512"
 os = "linux"
 
     [[finufft.download]]
-    sha256 = "abd818e61ccbf5bc7378c576dada11cfda062ebe3c5b0397f55df6d5f1ea1cd0"
-    url = "https://github.com/JuliaBinaryWrappers/finufft_jll.jl/releases/download/finufft-v2.4.0+1/finufft.v2.4.0.x86_64-linux-musl-march+avx512.tar.gz"
+    sha256 = "18d5c0e3f417cbbb178bec9e8884a9bb1c6bf4b516c948004bf0cf23c1c3572d"
+    url = "https://github.com/JuliaBinaryWrappers/finufft_jll.jl/releases/download/finufft-v2.4.1+0/finufft.v2.4.1.x86_64-linux-musl-march+avx512.tar.gz"
 [[finufft]]
 arch = "x86_64"
-git-tree-sha1 = "df98da56039a01004cdec176d7cbc879aecc2778"
+git-tree-sha1 = "5e5c5bf31c4efb3a7df1d9855e5940b94cc2dc68"
 lazy = true
 libc = "musl"
 march = "x86_64"
 os = "linux"
 
     [[finufft.download]]
-    sha256 = "035b3d1da7b19d2f8acd1ab08632be0031add2682c03048fa09df6046e22accd"
-    url = "https://github.com/JuliaBinaryWrappers/finufft_jll.jl/releases/download/finufft-v2.4.0+1/finufft.v2.4.0.x86_64-linux-musl-march+x86_64.tar.gz"
+    sha256 = "76f270c9ddfe3f823be8c78ff7051ce51bb31bb889b7f3ded9812f2f7ed972df"
+    url = "https://github.com/JuliaBinaryWrappers/finufft_jll.jl/releases/download/finufft-v2.4.1+0/finufft.v2.4.1.x86_64-linux-musl-march+x86_64.tar.gz"
 [[finufft]]
 arch = "x86_64"
-git-tree-sha1 = "59f1269a1dd8c153f85294f2edfbab2b3e0d3f94"
+git-tree-sha1 = "c0a56cc5ad48359ebf8771094d56201cb7439464"
 lazy = true
 march = "avx"
 os = "freebsd"
 
     [[finufft.download]]
-    sha256 = "8aad7ecca2f066aeb63f7f50fc879b03534ee1517ddfeab701e196721a8c9715"
-    url = "https://github.com/JuliaBinaryWrappers/finufft_jll.jl/releases/download/finufft-v2.4.0+1/finufft.v2.4.0.x86_64-unknown-freebsd-march+avx.tar.gz"
+    sha256 = "e68893324a35596e7c58d2e5053d0ba01071c2b46a2b4d22446a50ffda729b3e"
+    url = "https://github.com/JuliaBinaryWrappers/finufft_jll.jl/releases/download/finufft-v2.4.1+0/finufft.v2.4.1.x86_64-unknown-freebsd-march+avx.tar.gz"
 [[finufft]]
 arch = "x86_64"
-git-tree-sha1 = "ba6923ee6a282eceb27e949ce731800d07009bc6"
+git-tree-sha1 = "0c1fc9dc18d866a31b2992766adbde070381b3f6"
 lazy = true
 march = "avx2"
 os = "freebsd"
 
     [[finufft.download]]
-    sha256 = "d6f7e0ce0e1799cb3ceb959ef5221c34ff87c418286096c9b3a04023e2d21fcd"
-    url = "https://github.com/JuliaBinaryWrappers/finufft_jll.jl/releases/download/finufft-v2.4.0+1/finufft.v2.4.0.x86_64-unknown-freebsd-march+avx2.tar.gz"
+    sha256 = "aa85ca456dc7c9a58715bf03b9757f5a5cdef1a45fb4680a6c5376f34ba0c917"
+    url = "https://github.com/JuliaBinaryWrappers/finufft_jll.jl/releases/download/finufft-v2.4.1+0/finufft.v2.4.1.x86_64-unknown-freebsd-march+avx2.tar.gz"
 [[finufft]]
 arch = "x86_64"
-git-tree-sha1 = "a84705e7976ef92b8ccdb9cb2d47d7f1bc24d1c5"
+git-tree-sha1 = "059a89e1b7aaaad862ffcc9ce4e8f01b60da81dd"
 lazy = true
 march = "avx512"
 os = "freebsd"
 
     [[finufft.download]]
-    sha256 = "21ad595e35e5f17edd5cb78c8d3732d705c64a32032b6a91b065ee2da8c9ce8b"
-    url = "https://github.com/JuliaBinaryWrappers/finufft_jll.jl/releases/download/finufft-v2.4.0+1/finufft.v2.4.0.x86_64-unknown-freebsd-march+avx512.tar.gz"
+    sha256 = "6d01598631e4ee5ec4c79976838e95abeaf8a3293b32573d255e7964c19607a4"
+    url = "https://github.com/JuliaBinaryWrappers/finufft_jll.jl/releases/download/finufft-v2.4.1+0/finufft.v2.4.1.x86_64-unknown-freebsd-march+avx512.tar.gz"
 [[finufft]]
 arch = "x86_64"
-git-tree-sha1 = "7413c359f2d50ce554e52bfbb3c9a4a9a76d7929"
+git-tree-sha1 = "2baa58753274c544400b64e16d43d038d7817254"
 lazy = true
 march = "x86_64"
 os = "freebsd"
 
     [[finufft.download]]
-    sha256 = "6d366193acac74f46dd47f1cc0cc42a749c9f022664dcbfd620fa02fd41a24ba"
-    url = "https://github.com/JuliaBinaryWrappers/finufft_jll.jl/releases/download/finufft-v2.4.0+1/finufft.v2.4.0.x86_64-unknown-freebsd-march+x86_64.tar.gz"
+    sha256 = "78e5994ee367dc0ea06c552f6a7cf182d583559389e0adf9a463efc8e5b97cf6"
+    url = "https://github.com/JuliaBinaryWrappers/finufft_jll.jl/releases/download/finufft-v2.4.1+0/finufft.v2.4.1.x86_64-unknown-freebsd-march+x86_64.tar.gz"
 [[finufft]]
 arch = "x86_64"
 cxxstring_abi = "cxx03"
-git-tree-sha1 = "f199ee81267cc57b1d6760914da2e5364fb38baf"
+git-tree-sha1 = "18cd43e26fd6322823e86b29490f673d1769a0bc"
 lazy = true
 march = "avx"
 os = "windows"
 
     [[finufft.download]]
-    sha256 = "ddbda3bdefb15f30d3faf30eac0c7c096d7a522dc18db6d06e5625213a1ee837"
-    url = "https://github.com/JuliaBinaryWrappers/finufft_jll.jl/releases/download/finufft-v2.4.0+1/finufft.v2.4.0.x86_64-w64-mingw32-cxx03-march+avx.tar.gz"
+    sha256 = "b9ee98a9a2906d850c98ac505c7756878d258f2e4ba0291139613b1185d6f9aa"
+    url = "https://github.com/JuliaBinaryWrappers/finufft_jll.jl/releases/download/finufft-v2.4.1+0/finufft.v2.4.1.x86_64-w64-mingw32-cxx03-march+avx.tar.gz"
 [[finufft]]
 arch = "x86_64"
 cxxstring_abi = "cxx03"
-git-tree-sha1 = "655a34d8ca5d40e917f5086c8967c547a5413940"
+git-tree-sha1 = "d9097802b543470a4c4bcdf7f1cd75c3cb6b869f"
 lazy = true
 march = "avx2"
 os = "windows"
 
     [[finufft.download]]
-    sha256 = "a528fd16bda5ec2df19808b8517693e60038053b8fda947503a465dd9ab56dad"
-    url = "https://github.com/JuliaBinaryWrappers/finufft_jll.jl/releases/download/finufft-v2.4.0+1/finufft.v2.4.0.x86_64-w64-mingw32-cxx03-march+avx2.tar.gz"
+    sha256 = "4f28295a85f5fd87b22924c115c5568cec3b0136be5abe1886fd820e56dd9ba5"
+    url = "https://github.com/JuliaBinaryWrappers/finufft_jll.jl/releases/download/finufft-v2.4.1+0/finufft.v2.4.1.x86_64-w64-mingw32-cxx03-march+avx2.tar.gz"
 [[finufft]]
 arch = "x86_64"
 cxxstring_abi = "cxx03"
-git-tree-sha1 = "5a884a605db435042e786fe0b11c4a28cf274179"
+git-tree-sha1 = "99824690699cf75e9d46cdecdda7520fce6e65db"
 lazy = true
 march = "avx512"
 os = "windows"
 
     [[finufft.download]]
-    sha256 = "99f48b242a4829a694c04aa7579e3e16cab25bb31dfa8ea5d459183e7a3ebd3a"
-    url = "https://github.com/JuliaBinaryWrappers/finufft_jll.jl/releases/download/finufft-v2.4.0+1/finufft.v2.4.0.x86_64-w64-mingw32-cxx03-march+avx512.tar.gz"
+    sha256 = "27acc8336c24ef4dd05c653eabf6754eaef6a9999dc57fc5401e3d773da137b1"
+    url = "https://github.com/JuliaBinaryWrappers/finufft_jll.jl/releases/download/finufft-v2.4.1+0/finufft.v2.4.1.x86_64-w64-mingw32-cxx03-march+avx512.tar.gz"
 [[finufft]]
 arch = "x86_64"
 cxxstring_abi = "cxx03"
-git-tree-sha1 = "27184c6f607b1a43e2bd35f9de897ea0b60e1d0b"
+git-tree-sha1 = "78e7a8c57fdd7201a8d2fa6714640ff1ac646821"
 lazy = true
 march = "x86_64"
 os = "windows"
 
     [[finufft.download]]
-    sha256 = "82a88209be3aa01315bf2ed162a50b3571cee028c4673a049cb58e4ef18cacde"
-    url = "https://github.com/JuliaBinaryWrappers/finufft_jll.jl/releases/download/finufft-v2.4.0+1/finufft.v2.4.0.x86_64-w64-mingw32-cxx03-march+x86_64.tar.gz"
+    sha256 = "e2c2bc9f1e2573f5a6426188e8bdba84505c77b48897a0b3bd3013ae6a686edb"
+    url = "https://github.com/JuliaBinaryWrappers/finufft_jll.jl/releases/download/finufft-v2.4.1+0/finufft.v2.4.1.x86_64-w64-mingw32-cxx03-march+x86_64.tar.gz"
 [[finufft]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "30366199bc69c4901535b75531ff8b02818be763"
+git-tree-sha1 = "7b02a4dd562842299d1d549d8e2f50f4af29f4e5"
 lazy = true
 march = "avx"
 os = "windows"
 
     [[finufft.download]]
-    sha256 = "8a93b2daf455907c444e772e6bbc16583a6d31cc923a78d2417e73585e5654c4"
-    url = "https://github.com/JuliaBinaryWrappers/finufft_jll.jl/releases/download/finufft-v2.4.0+1/finufft.v2.4.0.x86_64-w64-mingw32-cxx11-march+avx.tar.gz"
+    sha256 = "0aea3fdabfd2243a7a3e6ef5e25f3af682ce0ec9adb7f65328777d0234325d8b"
+    url = "https://github.com/JuliaBinaryWrappers/finufft_jll.jl/releases/download/finufft-v2.4.1+0/finufft.v2.4.1.x86_64-w64-mingw32-cxx11-march+avx.tar.gz"
 [[finufft]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "8a2d54657c2bae69b0f817370c457f9511978b56"
+git-tree-sha1 = "d4543ae1af4b52dad1b7942de8d2e4ec76a4d8df"
 lazy = true
 march = "avx2"
 os = "windows"
 
     [[finufft.download]]
-    sha256 = "840fd87a87e194c103f84f73053b477898f8c1c46b5adadf1d176b93af29b0d9"
-    url = "https://github.com/JuliaBinaryWrappers/finufft_jll.jl/releases/download/finufft-v2.4.0+1/finufft.v2.4.0.x86_64-w64-mingw32-cxx11-march+avx2.tar.gz"
+    sha256 = "3776ccc1088cdfa3dd8514d1401eeaf41d852f1866e453e7a826057228037f55"
+    url = "https://github.com/JuliaBinaryWrappers/finufft_jll.jl/releases/download/finufft-v2.4.1+0/finufft.v2.4.1.x86_64-w64-mingw32-cxx11-march+avx2.tar.gz"
 [[finufft]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "fcf26637d1c2f3b0f49f747640cbfe18ee577c5a"
+git-tree-sha1 = "0adb283619bf251188616e9c85cc6a6665d0e889"
 lazy = true
 march = "avx512"
 os = "windows"
 
     [[finufft.download]]
-    sha256 = "9969f6e4644c52809d473a1aa472f2160cd5ccd100daf6dcc9685b583b3ccc42"
-    url = "https://github.com/JuliaBinaryWrappers/finufft_jll.jl/releases/download/finufft-v2.4.0+1/finufft.v2.4.0.x86_64-w64-mingw32-cxx11-march+avx512.tar.gz"
+    sha256 = "df9d013e22447f00d7b7d506d6bb1938bd5e46e79701419f91d340d460167cbf"
+    url = "https://github.com/JuliaBinaryWrappers/finufft_jll.jl/releases/download/finufft-v2.4.1+0/finufft.v2.4.1.x86_64-w64-mingw32-cxx11-march+avx512.tar.gz"
 [[finufft]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "d5e3dcd105dce3613da78fe0f87294a3ee545512"
+git-tree-sha1 = "e5120c2070478dad08cc58a64db2a1b1e0213326"
 lazy = true
 march = "x86_64"
 os = "windows"
 
     [[finufft.download]]
-    sha256 = "ed0526cb611ce2489023c2099b817fef87143660479280be6fa762dba2a8dc6f"
-    url = "https://github.com/JuliaBinaryWrappers/finufft_jll.jl/releases/download/finufft-v2.4.0+1/finufft.v2.4.0.x86_64-w64-mingw32-cxx11-march+x86_64.tar.gz"
+    sha256 = "7c28feb60c5115052ec80394872e5f8dc6cb1a7b3b09a613c41a2e9a8304fcfa"
+    url = "https://github.com/JuliaBinaryWrappers/finufft_jll.jl/releases/download/finufft-v2.4.1+0/finufft.v2.4.1.x86_64-w64-mingw32-cxx11-march+x86_64.tar.gz"
