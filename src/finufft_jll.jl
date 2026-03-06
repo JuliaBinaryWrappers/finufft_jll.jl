@@ -7,5 +7,5 @@ Base.include(@__MODULE__, joinpath("..", ".pkg", "platform_augmentation.jl"))
 import JLLWrappers
 
 JLLWrappers.@generate_main_file_header("finufft")
-JLLWrappers.@generate_main_file("finufft", UUID("c41cd5a2-72a3-5203-9076-a500b088fc82"))
+JLLWrappers.@generate_main_file("finufft", Base.UUID("c41cd5a2-72a3-5203-9076-a500b088fc82"))
 end  # module finufft_jll
